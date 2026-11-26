@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cadastro de voluntários do Movimento Longevo, ONG fictícia que leva exercício físico a idosos de Instituições de Longa Permanência.">
+  <title>Cadastro de voluntário | Movimento Longevo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container">
+      <p class="marca">Movimento<br>Longevo</p>
+    </div>
+  </header>
+
+  <main class="container cadastro">
+
+    <div class="cadastro-info">
+      <p class="sobretitulo">Seja voluntário</p>
+      <h1>Cadastro de <em>voluntário</em></h1>
+      <p>Preencha seus dados para participar dos programas de exercício físico com idosos moradores de ILPIs. Entramos em contato em até dois dias úteis.</p>
+    </div>
+
+    <!-- A validação dos campos é feita no script.js, por isso o novalidate -->
+    <form class="formulario" id="form-cadastro" novalidate>
+      <div class="campo">
+        <input type="text" id="nome" name="nome" placeholder=" " autocomplete="name" aria-describedby="erro-nome">
+        <label for="nome">Nome completo</label>
+        <p class="erro" id="erro-nome"></p>
+      </div>
+
+      <div class="campo">
+        <input type="email" id="email" name="email" placeholder=" " autocomplete="email" aria-describedby="erro-email">
+        <label for="email">E-mail</label>
+        <p class="erro" id="erro-email"></p>
+      </div>
+
+      <div class="campo">
+        <input type="tel" id="telefone" name="telefone" placeholder=" " autocomplete="tel" aria-describedby="erro-telefone">
+        <label for="telefone">Telefone com DDD</label>
+        <p class="erro" id="erro-telefone"></p>
+      </div>
+
+      <div class="campo">
+        <input type="date" id="nascimento" name="nascimento" aria-describedby="erro-nascimento">
+        <label for="nascimento" class="fixo">Data de nascimento</label>
+        <p class="erro" id="erro-nascimento"></p>
+      </div>
+
+      <div class="campo">
+        <select id="area" name="area" aria-describedby="erro-area">
+          <option value="">Selecione</option>
+          <option value="educacao-fisica">Educação física</option>
+          <option value="fisioterapia">Fisioterapia</option>
+          <option value="apoio">Apoio nas atividades</option>
+          <option value="administrativo">Administrativo</option>
+        </select>
+        <label for="area" class="fixo">Área de atuação</label>
+        <p class="erro" id="erro-area"></p>
+      </div>
+
+      <button class="btn btn-laranja" type="submit">Cadastrar</button>
+
+      <p class="sucesso" id="mensagem-sucesso" role="status"></p>
+    </form>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
